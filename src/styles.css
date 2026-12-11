@@ -2292,3 +2292,8 @@ body.dark-mode .ir-btn.ghost{background:transparent;color:var(--text-primary)}
   .ir-table{display:block;overflow-x:auto}
   .ir-bar-l{width:110px}
 }
+
+/* National Health League emblem (cross / heart / anchor) in the existing logo boxes */
+/* Damon's exact logo image (cropped only), fitted inside the existing boxes */
+.hd-mark:has(img),.auth-mark:has(img){background:transparent;overflow:hidden}
+.hd-mark img,.auth-mark img{display:block;width:100%;height:100%;object-fit:contain}

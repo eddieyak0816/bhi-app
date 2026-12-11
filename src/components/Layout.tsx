@@ -170,7 +170,7 @@ export function Layout({ children, currentPage = 'home', onNavigate, onLogout }:
   const renderLogo = (asHeading: boolean) => {
     const inner = (
       <>
-        <span className="hd-mark"><i /></span>
+        <span className="hd-mark"><img src="/nhl-logo.png" alt="" /></span>
         <span className="hd-logo-t">National<br />Health League</span>
       </>
     )

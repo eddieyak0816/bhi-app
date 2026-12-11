@@ -23,7 +23,7 @@ export default function AuthBrand({ title, text }: AuthBrandProps) {
       </svg>
 
       <div className="auth-logo">
-        <div className="auth-mark"><i /></div>
+        <div className="auth-mark"><img src="/nhl-logo.png" alt="" /></div>
         <div className="auth-logo-t">National<br />Health League</div>
       </div>
 
